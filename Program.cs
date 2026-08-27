@@ -16,7 +16,7 @@ namespace htel
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("\t\t\tWelcome to sydney hotel");
+            Console.WriteLine("\t\t\tWelcome to sydney hotel -Booking System");
 
             // CHANGE 3: Use a List instead of a fixed array
             List<Reservation> reservations = new List<Reservation>();
@@ -41,7 +41,7 @@ namespace htel
                     }
                     else
                     {
-                        Console.WriteLine("Invalid input. Please enter a whole number from 1 to 20.");
+                        Console.WriteLine("Invalid input. Please enter a number from 1 to 20.");
                     }
                 }
 
